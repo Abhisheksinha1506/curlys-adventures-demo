@@ -1,0 +1,5 @@
+platformer
+adventure
+casual
+fan-remake
+html5
