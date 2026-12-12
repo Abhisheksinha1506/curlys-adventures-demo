@@ -109,7 +109,7 @@ const RENDER = (() => {
     ctx.fillStyle = '#33691e'; ctx.font = 'bold 18px monospace';
     ctx.fillText('— a curly-haired kid, three worlds, one flag —', VW / 2, VH / 2 - 48);
     ctx.fillStyle = '#444'; ctx.font = '14px monospace';
-    ctx.fillText('Unofficial fan game', VW / 2, VH / 2 - 10);
+    ctx.fillText('Leap for the stars', VW / 2, VH / 2 - 10);
     ctx.fillText('Collect stars, dodge hazards, reach the flag!', VW / 2, VH / 2 + 16);
     ctx.fillStyle = '#b71c1c'; ctx.font = 'bold 18px monospace';
     ctx.fillText('← → move · ↑ / SPACE jump', VW / 2, VH / 2 + 56);

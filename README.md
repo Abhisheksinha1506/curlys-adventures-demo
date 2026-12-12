@@ -4,7 +4,7 @@
 
 A curly-haired kid leaps across floating islands, collecting stars on the way to the flag.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://springcurl-skies.vercel.app
 
