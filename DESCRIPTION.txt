@@ -1,1 +1,1 @@
-Curly's Adventures is a fan tribute to a lost InstallShield game demo. The archive preserves only SETUP.INI ("Curly's Adventure Demo") and a stub README — this tribute invents the adventure: a curly-haired kid platforming through three worlds collecting stars and reaching the flag.
+A curly-haired kid leaps across floating islands, collecting stars on the way to the flag.

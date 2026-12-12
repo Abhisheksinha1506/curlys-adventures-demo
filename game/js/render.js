@@ -48,7 +48,7 @@ const RENDER = (() => {
         for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.moveTo(hx + i * 10, hy + h.h); ctx.lineTo(hx + i * 10 + 5, hy); ctx.lineTo(hx + i * 10 + 10, hy + h.h); ctx.fill(); }
       }
     }
-    // player Curly — big curly hair!
+    // player Pip — big curly hair!
     const p = g.p;
     ctx.save(); ctx.translate(p.x, p.y - DATA.player.h / 2); ctx.scale(p.face, 1);
     if (!(p.inv > 0 && ((p.inv * 10) | 0) % 2)) {
@@ -105,11 +105,11 @@ const RENDER = (() => {
     ctx.beginPath(); ctx.arc(VW / 2 + 240, VH - 60, 200, Math.PI, 0); ctx.fill();
     ctx.textAlign = 'center';
     ctx.fillStyle = '#5d4037'; ctx.font = 'bold 46px monospace';
-    ctx.fillText("CURLY'S ADVENTURES", VW / 2, VH / 2 - 80);
+    ctx.fillText("SPRINGCURL SKIES", VW / 2, VH / 2 - 80);
     ctx.fillStyle = '#33691e'; ctx.font = 'bold 18px monospace';
     ctx.fillText('— a curly-haired kid, three worlds, one flag —', VW / 2, VH / 2 - 48);
     ctx.fillStyle = '#444'; ctx.font = '14px monospace';
-    ctx.fillText('Fan tribute to a lost InstallShield demo (Curly\'s Adventure Demo).', VW / 2, VH / 2 - 10);
+    ctx.fillText('Unofficial fan game', VW / 2, VH / 2 - 10);
     ctx.fillText('Collect stars, dodge hazards, reach the flag!', VW / 2, VH / 2 + 16);
     ctx.fillStyle = '#b71c1c'; ctx.font = 'bold 18px monospace';
     ctx.fillText('← → move · ↑ / SPACE jump', VW / 2, VH / 2 + 56);

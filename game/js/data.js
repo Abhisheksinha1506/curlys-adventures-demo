@@ -1,8 +1,5 @@
 'use strict';
-// Curly's Adventures — fan tribute.
-// Evidence: InstallShield demo "Curly's Adventure Demo" (SETUP.INI
 // AppName, 475MB free disk req), 148MB .cab payload absent, title suggests
-// adventure genre. Tribute: side-scrolling platformer adventure — curly-
 // haired kid, stars, hazards, exits.
 const DATA = {
   tile: 48,

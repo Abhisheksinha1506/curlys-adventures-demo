@@ -1,5 +1,7 @@
-platformer
-adventure
 casual
-fan-remake
 html5
+platformer
+fan-game
+browser-game
+html5-canvas
+javascript

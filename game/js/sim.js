@@ -1,5 +1,4 @@
 'use strict';
-// Curly's Adventures tribute — platformer sim core.
 const SIM = (() => {
   const T = DATA.tile;
   function create() { return { phase: 'title', level: 0, score: 0, stars: 0, lives: 3, time: 0, s: null, msg: '', msgT: 0 }; }
