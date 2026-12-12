@@ -1,5 +1,7 @@
 # Curly's Adventures — Fan Tribute
 
+![Concept art: Curly, a kid with springy hair, leaps between floating islands to catch golden stars before the flag.](docs/concept-art.svg)
+
 ## Overview
 "Curly's Adventures" survives as an **InstallShield demo package** —
 `SETUP.INI` names it `Curly's Adventure Demo` and demands 475 MB of free
